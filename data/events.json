@@ -1,25 +1,5 @@
 [
  {
-  "slug": "decorate-for-christmas",
-  "title": "Decorate for Christmas",
-  "start_utc": "2026-11-24T15:00:00Z",
-  "end_utc": "2026-11-28T17:00:00Z",
-  "date_text": "Tuesday, November 24, 2026",
-  "location": {
-   "name": "Faith Baptist Church",
-   "lines": [
-    "9230 Ridge Road",
-    "New Port Richey, FL 34654"
-   ]
-  },
-  "image": "/assets/img/event-decorate-for-christmas-2026-11-24.jpg",
-  "image_dimensions": "2000x1333",
-  "og_image": "https://faithbaptistnpr.com/assets/img/event-decorate-for-christmas-2026-11-24.jpg",
-  "description": "Come and help us decorate the church for Christmas! Tuesday, November 24 and Saturday, November 28. Sign up for a decorating shift.",
-  "excerpt_html": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Come and help us decorate the church for Christmas! Sign up here:</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\"><a href=\"https://www.signupgenius.com/go/10C0F4AA8A82AA5FDC43-67204431-christmas?useFullSite=true#/\" target=\"_blank\" rel=\"noopener\">Sign up</a></p></div></div></div></div></div></div>",
-  "body_html": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Come and help us decorate the church for Christmas! Sign up here:</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\"><a href=\"https://www.signupgenius.com/go/10C0F4AA8A82AA5FDC43-67204431-christmas?useFullSite=true#/\" target=\"_blank\" rel=\"noopener\">Sign up</a></p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Volunteer shifts:</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Tuesday, November 24, 10:00 AM–12:00 PM: Chapel Lobby and Annex; Chapel Hallway; Chapel Large tree and worship center.</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Tuesday, November 24, 2:00–4:00 PM: Connection point tree and room; Worship center Lobby; Worship center – stage and balcony.</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Saturday, November 28, 10:00 AM–12:00 PM: Outside Lights.</p></div></div></div></div></div></div>"
- },
- {
   "slug": "womens-breakfast",
   "title": "Women's Breakfast",
   "start_utc": "2026-12-05T14:00:00Z",
