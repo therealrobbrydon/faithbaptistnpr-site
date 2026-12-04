@@ -20,6 +20,27 @@
   "body_html": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Ladies, sign up to bring a dish and join us for a sweet time of encouragment and fellowship.</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\"><a href=\"https://fbcbelong.ccbchurch.com/goto/forms/741/responses/new\" target=\"_blank\" rel=\"noopener\">Sign up</a></p></div></div></div></div></div></div>"
  },
  {
+  "slug": "angel-tree",
+  "title": "Angel Tree",
+  "start_utc": "2026-12-11T05:00:00Z",
+  "end_utc": "2026-12-12T04:59:00Z",
+  "hide_time": true,
+  "date_text": "Friday, December 11, 2026",
+  "location": {
+   "name": "Worship Center foyer, Faith Baptist Church",
+   "lines": [
+    "9230 Ridge Road",
+    "New Port Richey, FL 34654"
+   ]
+  },
+  "image": "/assets/img/event-angel-tree-2026-12-11.jpg",
+  "image_dimensions": "1080x608",
+  "og_image": "https://faithbaptistnpr.com/assets/img/event-angel-tree-2026-12-11.jpg",
+  "description": "🎄 Give the Gift of Christmas! 🎄 This Christmas season, Faith is partnering with the Salvation Army to support our local community. We invite you to stop by the Angel Tree in the Worship Center foyer and select a tag to shop for a child in need. 🛍️ Simply take a tag, purchase the gifts listed, and return them to the Salvation Army by Friday, December 11. Thank you for helping us share the love of Jesus this Christmas season! ❤️",
+  "excerpt_html": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">🎄 Give the Gift of Christmas! 🎄</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">This Christmas season, Faith is partnering with the Salvation Army to support our local community. We invite you to stop by the Angel Tree in the Worship Center foyer and select a tag to shop for a child in need.</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">🛍️ Simply take a tag, purchase the gifts listed, and return them to the Salvation Army by Friday, December 11.</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Thank you for helping us share the love of Jesus this Christmas season! ❤️</p></div></div></div></div></div></div>",
+  "body_html": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">🎄 Give the Gift of Christmas! 🎄</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">This Christmas season, Faith is partnering with the Salvation Army to support our local community. We invite you to stop by the Angel Tree in the Worship Center foyer and select a tag to shop for a child in need.</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">🛍️ Simply take a tag, purchase the gifts listed, and return them to the Salvation Army by Friday, December 11.</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Thank you for helping us share the love of Jesus this Christmas season! ❤️</p></div></div></div></div></div></div>"
+ },
+ {
   "slug": "seniors-idlewild-christmas-production",
   "title": "Melodies of Christmas Production at Idlewild",
   "start_utc": "2026-12-12T19:15:00Z",
