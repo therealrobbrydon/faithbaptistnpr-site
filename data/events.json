@@ -1,25 +1,5 @@
 [
  {
-  "slug": "womens-breakfast",
-  "title": "Women's Breakfast",
-  "start_utc": "2026-12-05T14:00:00Z",
-  "end_utc": "2026-12-05T16:00:00Z",
-  "date_text": "Saturday, December 5, 2026",
-  "location": {
-   "name": "Chapel, Faith Baptist Church",
-   "lines": [
-    "9230 Ridge Road",
-    "New Port Richey, FL 34654"
-   ]
-  },
-  "image": "/assets/img/event-womens-breakfast-stock.jpg",
-  "image_dimensions": "1600x900",
-  "og_image": "https://faithbaptistnpr.com/assets/img/event-womens-breakfast-stock.jpg",
-  "description": "Ladies, sign up to bring a dish and join us for a sweet time of encouragment and fellowship.",
-  "excerpt_html": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Ladies, sign up to bring a dish and join us for a sweet time of encouragment and fellowship.</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\"><a href=\"https://fbcbelong.ccbchurch.com/goto/forms/741/responses/new\" target=\"_blank\" rel=\"noopener\">Sign up</a></p></div></div></div></div></div></div>",
-  "body_html": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Ladies, sign up to bring a dish and join us for a sweet time of encouragment and fellowship.</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\"><a href=\"https://fbcbelong.ccbchurch.com/goto/forms/741/responses/new\" target=\"_blank\" rel=\"noopener\">Sign up</a></p></div></div></div></div></div></div>"
- },
- {
   "slug": "seniors-christmas-carol-sing",
   "title": "Seniors’ Christmas Carol Sing",
   "start_utc": "2026-12-09T15:00:00Z",
