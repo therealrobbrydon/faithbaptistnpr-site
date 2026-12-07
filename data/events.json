@@ -190,6 +190,26 @@
   "body_html": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">This class is for kids ages 4yrs-5th grade and their parents.</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">We will be discussing baptism and salvation.</p></div></div></div></div></div></div>"
  },
  {
+  "slug": "sewing-day-for-selahs-heart",
+  "title": "Sewing Day for Selah's Heart",
+  "start_utc": "2027-01-19T14:00:00Z",
+  "end_utc": "2027-01-19T20:00:00Z",
+  "date_text": "Tuesday, January 19, 2027",
+  "location": {
+   "name": "The Annex, Faith Baptist Church",
+   "lines": [
+    "9230 Ridge Road",
+    "New Port Richey, FL 34654"
+   ]
+  },
+  "image": "/assets/img/04e8a0fcd6-fyp-31-header-womens.jpg",
+  "image_dimensions": "1920x825",
+  "og_image": "https://faithbaptistnpr.com/assets/img/04e8a0fcd6-fyp-31-header-womens.jpg",
+  "description": "🧵 Save the Date – Sewing Day for Selah's Heart! Join us for a special day of sewing, ironing, fellowship, and serving others as we partner with Selah's Heart to bring comfort and love to grieving families. 📅 Tuesday, January 19 🕘 9:00 AM – 3:00 PM 📍 The Annex Come be a part of this meaningful ministry as we share the love of Christ, one stitch at a time!",
+  "excerpt_html": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">🧵 Save the Date – Sewing Day for Selah's Heart!</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Join us for a special day of sewing, ironing, fellowship, and serving others as we partner with Selah's Heart to bring comfort and love to grieving families.</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">📅 Tuesday, January 19 🕘 9:00 AM – 3:00 PM 📍 The Annex</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Come be a part of this meaningful ministry as we share the love of Christ, one stitch at a time!</p></div></div></div></div></div></div>",
+  "body_html": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">🧵 Save the Date – Sewing Day for Selah's Heart!</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Join us for a special day of sewing, ironing, fellowship, and serving others as we partner with Selah's Heart to bring comfort and love to grieving families.</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">📅 Tuesday, January 19 🕘 9:00 AM – 3:00 PM 📍 The Annex</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Come be a part of this meaningful ministry as we share the love of Christ, one stitch at a time!</p></div></div></div></div></div></div>"
+ },
+ {
   "slug": "upward-soccer-season",
   "title": "Upward Soccer Season",
   "start_utc": "2027-01-23T05:00:00Z",
