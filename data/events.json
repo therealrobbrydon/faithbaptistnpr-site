@@ -151,6 +151,27 @@
   "body_html": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">⚽ Upward Soccer Season Is Coming! ⚽</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Save the Dates!</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">We're excited to once again host another fun-filled season of Upward Soccer at Faith in the new year!</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Whether your child is new to soccer or returning for another season, we can't wait to see everyone back on the field!</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">📅 Evaluation Day: January 9</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">⚽ Soccer Season: January 23 – March 13</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">👟 Ages: 4 years old – 8th Grade</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Upward Soccer Registration is NOW OPEN! Don’t miss out on early registration pricing! Sign up today and join us for an exciting season!</p></div></div></div></div></div></div>"
  },
  {
+  "slug": "baptism-class",
+  "title": "Baptism Class",
+  "start_utc": "2027-01-10T15:45:00Z",
+  "end_utc": "2027-01-11T04:59:00Z",
+  "hide_end": true,
+  "date_text": "Sunday, January 10, 2027",
+  "location": {
+   "name": "Room WC102, Faith Baptist Church",
+   "lines": [
+    "9230 Ridge Road",
+    "New Port Richey, FL 34654"
+   ]
+  },
+  "image": "/assets/img/8c47c403a5-baptism-fbc.jpg",
+  "image_dimensions": "1920x660",
+  "og_image": "https://faithbaptistnpr.com/assets/img/8c47c403a5-baptism-fbc.jpg",
+  "description": "Sunday, January 10th | 10:45am | Room: WC102 If you are interested in being baptized, this class is for you! We can’t wait to see you there! No sign-up required.",
+  "excerpt_html": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Sunday, January 10th | 10:45am | Room: WC102</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">If you are interested in being baptized, this class is for you! We can’t wait to see you there!</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">No sign-up required.</p></div></div></div></div></div></div>",
+  "body_html": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Sunday, January 10th | 10:45am | Room: WC102</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">If you are interested in being baptized, this class is for you! We can’t wait to see you there!</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">No sign-up required.</p></div></div></div></div></div></div>"
+ },
+ {
   "slug": "faith-kids-starting-point-class",
   "title": "Faith Kids Starting Point Class",
   "start_utc": "2027-01-10T15:45:00Z",
