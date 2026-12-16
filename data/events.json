@@ -172,6 +172,26 @@
   "body_html": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Monday, January 11 | 6:00pm | In the Chapel</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Come celebrate with us and help support Ned and Alyssa in preparing for their first baby.</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\"><a href=\"https://fbcbelong.ccbchurch.com/goto/forms/748/responses/new\" target=\"_blank\" rel=\"noopener\">Sign up</a></p></div></div></div></div></div></div>"
  },
  {
+  "slug": "mens-breakfast",
+  "title": "Men's Breakfast",
+  "start_utc": "2027-01-16T13:00:00Z",
+  "end_utc": "2027-01-16T14:30:00Z",
+  "date_text": "Saturday, January 16, 2027",
+  "location": {
+   "name": "The Chapel, Faith Baptist Church",
+   "lines": [
+    "9230 Ridge Road",
+    "New Port Richey, FL 34654"
+   ]
+  },
+  "image": "/assets/img/6c22d4b2fc-event-mens-breakfast-2026-11-07.jpg",
+  "image_dimensions": "960x540",
+  "og_image": "https://faithbaptistnpr.com/assets/img/6c22d4b2fc-event-mens-breakfast-2026-11-07.jpg",
+  "description": "Saturday, January 16 | 8:00am - 9:30am | In the Chapel Sign up to bring a dish and join us for a morning of richness in God's word and a time of fellowship.",
+  "excerpt_html": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Saturday, January 16 | 8:00am - 9:30am | In the Chapel</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Sign up to bring a dish and join us for a morning of richness in God's word and a time of fellowship.</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\"><a href=\"https://fbcbelong.ccbchurch.com/goto/forms/749/responses/new\" target=\"_blank\" rel=\"noopener\">Sign up</a></p></div></div></div></div></div></div>",
+  "body_html": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Saturday, January 16 | 8:00am - 9:30am | In the Chapel</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Sign up to bring a dish and join us for a morning of richness in God's word and a time of fellowship.</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\"><a href=\"https://fbcbelong.ccbchurch.com/goto/forms/749/responses/new\" target=\"_blank\" rel=\"noopener\">Sign up</a></p></div></div></div></div></div></div>"
+ },
+ {
   "slug": "connection-class",
   "title": "Connection Class",
   "start_utc": "2027-01-17T17:00:00Z",
