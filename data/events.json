@@ -1,23 +1,5 @@
 [
  {
-  "slug": "mike-fasano-food-drive",
-  "title": "Mike Fasano Food Drive",
-  "start_utc": "2026-12-18T14:00:00Z",
-  "end_utc": "2026-12-19T04:59:00Z",
-  "hide_end": true,
-  "date_text": "Friday, December 18, 2026",
-  "location": {
-   "name": "",
-   "lines": []
-  },
-  "image": "/assets/img/event-mike-fasano-food-drive-stock.jpg",
-  "image_dimensions": "1600x1067",
-  "og_image": "https://faithbaptistnpr.com/assets/img/event-mike-fasano-food-drive-stock.jpg",
-  "description": "Hosting Mike Fasano Food Drive, Friday, December 18, 9:00am.",
-  "excerpt_html": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Friday, December 18 | 9:00am</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Hosting Mike Fasano Food Drive</p></div></div></div></div></div></div>",
-  "body_html": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Friday, December 18 | 9:00am</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Hosting Mike Fasano Food Drive</p></div></div></div></div></div></div>"
- },
- {
   "slug": "celebrate-christmas",
   "title": "Celebrate Christmas",
   "start_utc": "2026-12-20T14:00:00Z",
