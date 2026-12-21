@@ -1,23 +1,5 @@
 [
  {
-  "slug": "celebrate-christmas",
-  "title": "Celebrate Christmas",
-  "start_utc": "2026-12-20T14:00:00Z",
-  "end_utc": "2026-12-20T17:30:00Z",
-  "hide_end": true,
-  "date_text": "Sunday, December 20, 2026",
-  "location": {
-   "name": "",
-   "lines": []
-  },
-  "image": "/assets/img/event-celebrate-christmas-2026-12-20.jpg",
-  "image_dimensions": "776x436",
-  "og_image": "https://faithbaptistnpr.com/assets/img/event-celebrate-christmas-2026-12-20.jpg",
-  "description": "Join us on the Sunday before Christmas as we celebrate the birth of Jesus together during our regular service times.",
-  "excerpt_html": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Sunday, December 20 | 9:00am & 10:45am</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Join us on the Sunday before Christmas as we celebrate the birth of Jesus together during our regular service times. We’d love for you and your family to be part of this special morning!</p></div></div></div></div></div></div>",
-  "body_html": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Sunday, December 20 | 9:00am & 10:45am</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">Join us on the Sunday before Christmas as we celebrate the birth of Jesus together during our regular service times. We’d love for you and your family to be part of this special morning!</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">FREE FAMILY PHOTO</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">This beloved tradition at Faith is back! Dress in your Christmas best and join us in Room WC104 of the Worship Center after each service for a free professional family photo. It’s the perfect opportunity to capture a special Christmas memory with your family! For families, an extra option for a self-serve photo booth is available in the Education Building.</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">CHRISTMAS COOKIES</p><p data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\">You’re invited to stay awhile after each service! Enjoy some Christmas refreshments, connect with friends, and share in the joy of the season through sweet fellowship in room WC102.</p></div></div></div></div></div></div>"
- },
- {
   "slug": "young-adult-christmas-party",
   "title": "Young Adult Christmas Party",
   "start_utc": "2026-12-22T23:30:00Z",
